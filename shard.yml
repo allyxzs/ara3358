@@ -1,0 +1,10 @@
+name: ara3358
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Graphs & Coordinates Challenge Generator — generates deterministic coordinate points challenges with score, time budget and a seed target (ARA 3358, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3358:
+    main: src/main.cr
